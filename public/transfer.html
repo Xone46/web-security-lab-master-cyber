@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head><title>Virement bancaire</title></head>
+<body>
+ <h2>Effectuer un virement</h2>
+ <form action="/transfer" method="GET">
+ <input type="text" name="to"
+ placeholder="Destinataire"><br>
+ <input type="number" name="amount"
+ placeholder="Montant"><br>
+ <button type="submit">Envoyer</button>
+ </form>
+ <p>■■ Cette application est vulnérable
+ aux attaques CSRF.</p>
+</body>
+</html>
